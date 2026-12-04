@@ -1225,6 +1225,39 @@ entries:
   ortelius:
   - apiVersion: v2
     appVersion: 12.0.0
+    created: "2026-12-04T01:01:38.384281062Z"
+    dependencies:
+    - name: arangodb
+      repository: https://ortelius.github.io/arangodb/
+      version: 12.0.30
+    - name: ortelius
+      repository: https://ortelius.github.io/ortelius/
+      version: 12.0.545
+    - name: frontend
+      repository: https://ortelius.github.io/frontend/
+      version: 12.0.1664
+    - name: osvdev-job
+      repository: https://ortelius.github.io/osvdev-job/
+      version: 12.0.238
+    - name: relscanner-job
+      repository: https://ortelius.github.io/relscanner-job/
+      version: 12.0.1211
+    description: Post-Deployment Vulnerability Detection and AI Remediation
+    digest: b3272ec55f204420ca4b3a902b5886935c39ff6d814d8528616da4138e4b9747
+    home: https://ortelius.io
+    icon: https://ortelius.github.io/helmcharts/ortelius.svg
+    keywords:
+    - Vulnerability
+    - Remediation
+    - AI
+    - SBOM
+    name: ortelius
+    type: application
+    urls:
+    - https://github.com/DeployHubProject/helmcharts/releases/download/v12.0.177/ortelius-12.0.177.tgz
+    version: 12.0.177
+  - apiVersion: v2
+    appVersion: 12.0.0
     created: "2026-12-03T23:21:49.196891779Z"
     dependencies:
     - name: arangodb
@@ -1421,4 +1454,4 @@ entries:
     urls:
     - https://github.com/DeployHubProject/helmcharts/releases/download/v12.0.171/ortelius-12.0.171.tgz
     version: 12.0.171
-generated: "2026-12-03T23:21:49.195025641Z"
+generated: "2026-12-04T01:01:38.382334164Z"
